@@ -1,12 +1,12 @@
 # Account API
 
 * [getCryptoByPwd](https://github.com/BOXFoundation/box-js/wiki/API:-Account#getcryptobypwd)
-* [dumpAddrFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/_new#dumpaddrfromprivkey)
-* [dumpPubKeyFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/API%3A-Account/_edit#dumppubkeyfromprivkey)
-* [dumpCryptoFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/API%3A-Account/_edit#dumpcryptofromprivkey)
-* [dumpPubKeyHashFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/API%3A-Account/_edit#dumppubkeyhashfromprivkey)
-* [dumpPubKeyHashFromAddr](https://github.com/BOXFoundation/box-js/wiki/API%3A-Account/_edit#dumppubkeyhashfromaddr)
-* [dumpPrivKeyFromCrypto](https://github.com/BOXFoundation/box-js/wiki/API%3A-Account/_edit#dumpprivkeyfromcrypto)
+* [dumpAddrFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/API:-Account#dumpaddrfromprivkey)
+* [dumpPubKeyFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/API:-Account#dumppubkeyfromprivkey)
+* [dumpCryptoFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/API:-Account#dumpcryptofromprivkey)
+* [dumpPubKeyHashFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/API:-Account#dumppubkeyhashfromprivkey)
+* [dumpPubKeyHashFromAddr](https://github.com/BOXFoundation/box-js/wiki/API:-Account#dumppubkeyhashfromaddr)
+* [dumpPrivKeyFromCrypto](https://github.com/BOXFoundation/box-js/wiki/API:-Account#dumpprivkeyfromcrypto)
 
 ## Methods
 
