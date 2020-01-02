@@ -1,6 +1,6 @@
 ## boxd-js API
 * Account
-   * [Account]()
+   * [Account](https://github.com/BOXFoundation/box-js/wiki/API:-Account)
    * [Account manager]()
 * Core
    * [Block & Node]()
