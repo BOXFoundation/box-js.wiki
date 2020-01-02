@@ -36,8 +36,10 @@ Dump P2PKH-address from private-key
 #### Returns
     P2PKH-address <string>
 #### Example
+```js
 await boxdjs.Account.dumpAddrFromPrivKey('40b5608b183efc7b1940d09d29cc49c9ebbdaf8fb7d43e0dc079f56025ed6a4b')
 await boxdjs.Account.dumpAddrFromPrivKey(Buffer.from('40b5608b183efc7b1940d09d29cc49c9ebbdaf8fb7d43e0dc079f56025ed6a4b', 'hex'))
+```
 ---
 ### dumpPubKeyFromPrivKey
 Dump public-key from private-key
