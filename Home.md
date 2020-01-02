@@ -3,7 +3,7 @@
 ## Getting Started
 To understand the basic concepts of contentbox, please visit our homepage: https://contentbox.one. If you want to know more about it, please read the technical white paper first. For getting started guides and documentation, please see here:
 * [Developers' Guide]()
-* [API]()
+* [API](https://github.com/BOXFoundation/box-js/wiki/API)
 * [Resources](https://github.com/BOXFoundation/box-js/wiki/Resources)
 
 ## Testnet
