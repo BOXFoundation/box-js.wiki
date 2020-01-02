@@ -1,13 +1,12 @@
 # Account API
 
-* [getCryptoByPwd](https://github.com/BOXFoundation/box-js/wiki/_new#getCryptoByPwd)
+* [getCryptoByPwd](https://github.com/BOXFoundation/box-js/wiki/API:-Account#getcryptobypwd)
 * [dumpAddrFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/_new#dumpaddrfromprivkey)
-* [dumpAddrFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/_new#dumpAddrFromPrivKey)
-* [dumpPubKeyFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/_new#dumpPubKeyFromPrivKey)
-* [dumpCryptoFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/_new#dumpCryptoFromPrivKey)
-* [dumpPubKeyHashFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/_new#dumpPubKeyHashFromPrivKey)
-* [dumpPubKeyHashFromAddr](https://github.com/BOXFoundation/box-js/wiki/_new#dumpPubKeyHashFromAddr)
-* [dumpPrivKeyFromCrypto](https://github.com/BOXFoundation/box-js/wiki/_new#dumpPrivKeyFromCrypto)
+* [dumpPubKeyFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/API%3A-Account/_edit#dumppubkeyfromprivkey)
+* [dumpCryptoFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/API%3A-Account/_edit#dumpcryptofromprivkey)
+* [dumpPubKeyHashFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/API%3A-Account/_edit#dumppubkeyhashfromprivkey)
+* [dumpPubKeyHashFromAddr](https://github.com/BOXFoundation/box-js/wiki/API%3A-Account/_edit#dumppubkeyhashfromaddr)
+* [dumpPrivKeyFromCrypto](https://github.com/BOXFoundation/box-js/wiki/API%3A-Account/_edit#dumpprivkeyfromcrypto)
 
 ## Methods
 
@@ -23,8 +22,7 @@ Create an account
         P2SH: privK.privKey.toP2SHAddress,
         privateKey,
         cryptoJSON
-      }
-    >
+      }>
 #### Example
 ```js
 await boxdjs.Account.dumpPrivKeyFromCrypto(<key-store>, 'box1234')
