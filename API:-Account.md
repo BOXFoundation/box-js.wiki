@@ -1,7 +1,7 @@
 # Account API
 
-* [dumpAddrFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/_new#dumpaddrfromprivkey)
 * [getCryptoByPwd](https://github.com/BOXFoundation/box-js/wiki/_new#getCryptoByPwd)
+* [dumpAddrFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/_new#dumpaddrfromprivkey)
 * [dumpAddrFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/_new#dumpAddrFromPrivKey)
 * [dumpPubKeyFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/_new#dumpPubKeyFromPrivKey)
 * [dumpCryptoFromPrivKey](https://github.com/BOXFoundation/box-js/wiki/_new#dumpCryptoFromPrivKey)
@@ -17,16 +17,14 @@ Create an account
 #### Parameters
     password <string>
 #### Returns
-```js
-key-store <
- {
-   P2PKH: privK.privKey.toP2PKHAddress,
-   P2SH: privK.privKey.toP2SHAddress,
-   privateKey,
-   cryptoJSON
- }
->
-```
+    key-store <
+      {
+        P2PKH: privK.privKey.toP2PKHAddress,
+        P2SH: privK.privKey.toP2SHAddress,
+        privateKey,
+        cryptoJSON
+      }
+    >
 #### Example
 ```js
 await boxdjs.Account.dumpPrivKeyFromCrypto(<key-store>, 'box1234')
