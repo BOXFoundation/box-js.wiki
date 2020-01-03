@@ -1,16 +1,14 @@
 [<<< Return API Reference](https://github.com/BOXFoundation/box-js/wiki/API-Reference) 
 
-# Account Manager
+## Navigation
+* [addToAccList](https://github.com/BOXFoundation/box-js/wiki/API-:-Account-Manager#addtoacclist
+)
+* [sortAccList](https://github.com/BOXFoundation/box-js/wiki/API-:-Account-Manager#sortacclist)
 
 ## Premise
 ```js
 const accManager = new boxdjs.AccountManager(<acc-list>, <update-func>)
 ```
-
-## Navigation
-* [addToAccList](https://github.com/BOXFoundation/box-js/wiki/API-:-Account-Manager#addtoacclist
-)
-* [sortAccList](https://github.com/BOXFoundation/box-js/wiki/API-:-Account-Manager#sortacclist)
 
 ## Methods
 
