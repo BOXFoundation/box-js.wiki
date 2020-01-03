@@ -6,6 +6,9 @@
 * [faucet]()
 * [faucet]()
 * [faucet]()
+* [faucet]()
+* [faucet]()
+* [faucet]()
 
 ## Premise
 ```js
@@ -14,55 +17,144 @@ const api = new boxdjs.Api(fetch, <http://xxx>, 'http')
 
 ## Methods
 
-### getCurrentBlockHeight
-Get current block height.
+### faucet
+BOX Faucet
 
 #### Parameters
-    -
+    * address <string>
+    * amount <number> (*100000000)
 #### Returns
-    block-height <number>
+    Void
 #### Example
 ```js
-const { height } = await api.getCurrentBlockHeight()
+# faucet 1000 BOX to 'b1cRrJ9rhksTgaawpJ8B4sANUUMLGgCmsVA'
+await api.faucet({'b1cRrJ9rhksTgaawpJ8B4sANUUMLGgCmsVA', 1000 * 100000000})
 ```
 ---
-### getBlockHashByHeight
-Get block-hash by block-height.
+### getBalance
+Get BOX balance by address.
 
 #### Parameters
-    * block-height <number>
+    * address <string>
 #### Returns
-    block-hash <string>
+    balance <number>
 #### Example
 ```js
-const { hash } = await api.getBlockHashByHeight(11001)
+const { balance } = await api.getBalance('b1cRrJ9rhksTgaawpJ8B4sANUUMLGgCmsVA')
 ```
 ---
-### viewBlockDetail
-View block-detail by (hash | height).
+### getBalances
+Get BOX balance-list by address-list.
 
 #### Parameters
-    * type <'block_hash' | 'block_height'>
-    * value <string | number>
+    * address-list <string[]>
 #### Returns
-    block-detail <object>
+    balance-list <number[]>
 #### Example
 ```js
-await api.viewBlockDetail('block_hash', 'd9984d512645a95899a703b8ba962a8d24f1f5efc9206ec652ede9126b0e58c4')
-await api.viewBlockDetail('block_height', 11001)
+const { balance } = await api.getBalance(['b1cRrJ9rhksTgaawpJ8B4sANUUMLGgCmsVA', 'b1abnqbGs7ZnkShpFFusp8y1C3f1zQKwC9J'])
 ```
 ---
-### getBlockHeader
-Get block-header by (hash | height).
+### makeUnsignedBOXTx
+Make unsigned BOX transaction.
 
 #### Parameters
-    * type <'block_hash' | 'block_height'>
-    * value <string | number>
+    * OriginalTxReq <
+      {
+        from: <string>
+        to: <string[]>
+        amounts: <number[]> (*100000000)
+      }
+    >
 #### Returns
-    block-header <object>
+    UnsignedTx <
+      {
+        tx: {
+            data?;
+            lock_time?: <string>;
+            magic?: <number>;
+            version?: <number>;
+            vin: <Vin[]>;
+            vout: <Vout[]>;
+          };
+        rawMsgs;
+      }
+    >
 #### Example
 ```js
-await api.getBlockHeader('block_hash', 'd9984d512645a95899a703b8ba962a8d24f1f5efc9206ec652ede9126b0e58c4')
-await api.getBlockHeader('block_height', 11001)
+const unsigned_tx = await api.makeUnsignedBOXTx({
+      from: 'b1cRrJ9rhksTgaawpJ8B4sANUUMLGgCmsVA',
+      to: 'b1abnqbGs7ZnkShpFFusp8y1C3f1zQKwC9J',
+      amounts: [
+          200000000,
+          300000000
+        ]
+    })
+```
+---
+### fetchUtxos
+Fetch utxos.
+
+#### Parameters
+    * FetchUtxosReq <
+      {
+        addr: <string>
+        amount: <number> (*100000000)
+      }
+    >
+#### Returns
+    interface: Utxo {
+        out_point: {
+            hash: <string>;
+            index: <number>;
+        };
+        tx_out: {
+            value: <string>;
+            script_pub_key: <string>;
+        };
+        block_height: <number>;
+        is_coinbase: <boolean>;
+        is_spent: <boolean>;
+    }
+    Returns: utxo-list <Utxo[]>
+#### Example
+```js
+const utxo_res = await api.fetchUtxos({
+   addr: 'b1cRrJ9rhksTgaawpJ8B4sANUUMLGgCmsVA',
+   amount: '18000000000'
+})
+```
+---
+### createRawTx
+Create raw transaction.
+
+#### Parameters
+    * Raw <
+      {
+        addr: <string>
+        amount: <number> (*100000000)
+      }
+    >
+#### Returns
+    interface: Utxo {
+        out_point: {
+            hash: <string>;
+            index: <number>;
+        };
+        tx_out: {
+            value: <string>;
+            script_pub_key: <string>;
+        };
+        block_height: <number>;
+        is_coinbase: <boolean>;
+        is_spent: <boolean>;
+    }
+    Returns: utxo-list <Utxo[]>
+#### Example
+```js
+const utxo_res = await api.fetchUtxos({
+   addr: 'b1cRrJ9rhksTgaawpJ8B4sANUUMLGgCmsVA',
+   amount: '18000000000'
+})
 ```
 ---
