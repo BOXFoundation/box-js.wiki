@@ -1,7 +1,5 @@
 [<<< Return API Reference](https://github.com/BOXFoundation/box-js/wiki/API-Reference) 
 
-# Block & Node
-
 ## Navigation
 * [getCurrentBlockHeight]()
 * [getBlockHashByHeight]()
@@ -49,8 +47,7 @@ View block-detail by (hash | height).
     block-detail <object>
 #### Example
 ```js
-await api.viewBlockDetail('block_hash', '
-d9984d512645a95899a703b8ba962a8d24f1f5efc9206ec652ede9126b0e58c4')
+await api.viewBlockDetail('block_hash', 'd9984d512645a95899a703b8ba962a8d24f1f5efc9206ec652ede9126b0e58c4')
 await api.viewBlockDetail('block_height', 11001)
 ```
 ---
@@ -64,8 +61,7 @@ Get block-header by (hash | height).
     block-header <object>
 #### Example
 ```js
-await api.getBlockHeader('block_hash', '
-d9984d512645a95899a703b8ba962a8d24f1f5efc9206ec652ede9126b0e58c4')
+await api.getBlockHeader('block_hash', 'd9984d512645a95899a703b8ba962a8d24f1f5efc9206ec652ede9126b0e58c4')
 await api.getBlockHeader('block_height', 11001)
 ```
 ---
