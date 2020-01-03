@@ -1,4 +1,2 @@
-## Contentbox
-* [Website](https://contentbox.one)
-* [Tech Whitepaper](https://contentbox.one/wp-en.pdf)
-* [Explorer](http://testnet.contentbox.one/testnet/)
+## License
+[MIT](https://github.com/BOXFoundation/box-js/blob/feature/v1.1.0/LICENSE)
