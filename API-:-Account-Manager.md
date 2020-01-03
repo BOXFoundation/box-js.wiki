@@ -8,8 +8,9 @@ const accManager = new boxdjs.AccountManager(<acc-list>, <update-func>)
 ```
 
 ## Navigation
-* [addToAccList]()
-* [sortAccList]()
+* [addToAccList](https://github.com/BOXFoundation/box-js/wiki/API-:-Account-Manager#addtoacclist
+)
+* [sortAccList](https://github.com/BOXFoundation/box-js/wiki/API-:-Account-Manager#sortacclist)
 
 ## Methods
 
