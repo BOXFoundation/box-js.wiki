@@ -132,29 +132,33 @@ Create raw transaction.
     * Raw <
       {
         addr: <string>
-        amount: <number> (*100000000)
+        to: {
+        [to_addr: <string>]: number
+      }
+        privKey: <string>
       }
     >
+    is_raw: <boolean>
 #### Returns
-    interface: Utxo {
-        out_point: {
-            hash: <string>;
-            index: <number>;
-        };
-        tx_out: {
-            value: <string>;
-            script_pub_key: <string>;
-        };
-        block_height: <number>;
-        is_coinbase: <boolean>;
-        is_spent: <boolean>;
-    }
-    Returns: utxo-list <Utxo[]>
+    signed-transaction <
+      {
+        data?;
+        lock_time?: <string>;
+        magic?: <number>;
+        version?: <number>;
+        vin: Vin[];
+        vout: Vout[];
+      }
+    >
 #### Example
 ```js
-const utxo_res = await api.fetchUtxos({
-   addr: 'b1cRrJ9rhksTgaawpJ8B4sANUUMLGgCmsVA',
-   amount: '18000000000'
-})
+const created_tx = await api.createRawTx({
+  addr: 'b1cRrJ9rhksTgaawpJ8B4sANUUMLGgCmsVA',
+  to: {
+    "b1anHQsat7FrrtANEY85iowbJf6RsNTkB3a": 10001,
+    "b1knDdToJtecuFbeLEdoi286g3acoqhmrmG": 30003
+  },
+  privKey: '83d076d9dfc13980c9986c84e71f8224f01505f0f76310d0992f1509806068ef'
+)
 ```
 ---
