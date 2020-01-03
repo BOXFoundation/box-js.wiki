@@ -1,10 +1,10 @@
 [<<< Return API Reference](https://github.com/BOXFoundation/box-js/wiki/API-Reference) 
 
 ## Navigation
-* [getCurrentBlockHeight]()
-* [getBlockHashByHeight]()
-* [viewBlockDetail]()
-* [getBlockHeader]()
+* [getCurrentBlockHeight](https://github.com/BOXFoundation/box-js/wiki/API-:-Block-&-Node#getcurrentblockheight)
+* [getBlockHashByHeight](https://github.com/BOXFoundation/box-js/wiki/API-:-Block-&-Node#getblockhashbyheight)
+* [viewBlockDetail](https://github.com/BOXFoundation/box-js/wiki/API-:-Block-&-Node#viewblockdetail)
+* [getBlockHeader](https://github.com/BOXFoundation/box-js/wiki/API-:-Block-&-Node#getblockheader)
 
 ## Premise
 ```js
