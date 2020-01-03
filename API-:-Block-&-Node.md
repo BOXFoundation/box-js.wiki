@@ -8,7 +8,7 @@
 
 ## Premise
 ```js
-const api = new boxdjs.Api(fetch, Mock.endpoint_dev, 'http')
+const api = new boxdjs.Api(fetch, <http://xxx>, 'http')
 ```
 
 ## Methods
