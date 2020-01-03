@@ -8,6 +8,3 @@ To understand the basic concepts of contentbox, please visit our homepage: https
 
 ## Testnet
 A functional equivalent [Contentbox Testnet](http://testnet.contentbox.one/testnet/) is available now,allowing developers to interact with Contentbox freely.
-
-## License
-[MIT](https://github.com/BOXFoundation/box-js/blob/feature/v1.1.0/LICENSE)
