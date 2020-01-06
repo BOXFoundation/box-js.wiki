@@ -25,7 +25,7 @@ BOX Faucet
     Void
 #### Example
 ```js
-# faucet 1000 BOX to 'b1cRrJ9rhksTgaawpJ8B4sANUUMLGgCmsVA'
+// faucet 1000 BOX to 'b1cRrJ9rhksTgaawpJ8B4sANUUMLGgCmsVA'
 await api.faucet({'b1cRrJ9rhksTgaawpJ8B4sANUUMLGgCmsVA', 1000 * 100000000})
 ```
 ---
