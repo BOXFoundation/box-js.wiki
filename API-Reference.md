@@ -7,6 +7,7 @@
    * [Transaction]()
    * [Token]()
    * [Contract]()
+   * [Split Contract]()
 * [Utility Functions]()
 
 
