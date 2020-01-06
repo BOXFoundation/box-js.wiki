@@ -79,8 +79,8 @@ Encode token address.
 #### Parameters
     * token-info <
       {
-      opHash: <string>;
-      index: <number>;
+        opHash: <string>;
+        index: <number>;
       }
     >
 #### Returns
