@@ -2,7 +2,7 @@
 
 ## Navigation
 * [getTokenbalance](https://github.com/BOXFoundation/box-js/wiki/API-:-Token#gettokenbalance)
-* [getTokenbalances]https://github.com/BOXFoundation/box-js/wiki/API-:-Token#gettokenbalances)
+* [getTokenbalances](https://github.com/BOXFoundation/box-js/wiki/API-:-Token#gettokenbalances)
 * [makeUnsignedTokenIssueTx](https://github.com/BOXFoundation/box-js/wiki/API-:-Token#makeunsignedtokenissuetx)
 * [makeUnsignedTokenTx](https://github.com/BOXFoundation/box-js/wiki/API-:-Token#makeunsignedtokentx)
 
