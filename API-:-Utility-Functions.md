@@ -12,14 +12,14 @@
 * keccak256
 * isHexPrefixed
 * stripHexPrefix
-* [hex2BoxAddr]()
-* [box2HexAddr]()
-* [rawEncode]()
-* [rawDecode]()
-* [calcSplitAddr]()
-* [encodeTokenAddr]()
-* [decodeTokenAddr]()
-* [makeUnsignedTxHandle]()
+* [hex2BoxAddr](https://github.com/BOXFoundation/box-js/wiki/API-:-Utility-Functions#hex2boxaddr)
+* [box2HexAddr](https://github.com/BOXFoundation/box-js/wiki/API-:-Utility-Functions#box2hexaddr)
+* [rawEncode](https://github.com/BOXFoundation/box-js/wiki/API-:-Utility-Functions#rawencode)
+* [rawDecode](https://github.com/BOXFoundation/box-js/wiki/API-:-Utility-Functions#rawdecode)
+* [calcSplitAddr](https://github.com/BOXFoundation/box-js/wiki/API-:-Utility-Functions#calcsplitaddr)
+* [encodeTokenAddr](https://github.com/BOXFoundation/box-js/wiki/API-:-Utility-Functions#encodetokenaddr)
+* [decodeTokenAddr](https://github.com/BOXFoundation/box-js/wiki/API-:-Utility-Functions#decodetokenaddr)
+* [makeUnsignedTxHandle](https://github.com/BOXFoundation/box-js/wiki/API-:-Utility-Functions#decodetokenaddr)
 
 ## Methods
 
