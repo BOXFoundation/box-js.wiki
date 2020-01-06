@@ -27,16 +27,16 @@ Create an account
     }
 #### Example
 ```js
-# Create an account by password
+// Create an account by password
 await boxdjs.Account.getCryptoByPwd('box1234')
 
-# Import an account by (password + private-key)
+// Import an account by (password + private-key)
 await boxdjs.Account.getCryptoByPwd(
       'box1234',
       '40b5608b183efc7b1940d09d29cc49c9ebbdaf8fb7d43e0dc079f56025ed6a4b'
     )
 
-# Import an account by (password + key-store)
+// Import an account by (password + key-store)
 await boxdjs.Account.getCryptoByPwd(
       'box1234',
       await boxdjs.Account.dumpPrivKeyFromCrypto(<key-store>, 'box1234')
