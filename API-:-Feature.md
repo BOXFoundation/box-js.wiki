@@ -1,16 +1,16 @@
 [<<< Return API Reference](https://github.com/BOXFoundation/box-js/wiki/API-Reference) 
 
 ## Navigation
-* [signTxByPrivKey](https://github.com/BOXFoundation/box-js/wiki/API-:-Contract#makeunsignedcontracttx)
-* [signTxByCrypto](https://github.com/BOXFoundation/box-js/wiki/API-:-Contract#callcontract)
-* [makeBoxTxByCryptoUseBoxd](https://github.com/BOXFoundation/box-js/wiki/API-:-Contract#getlogs)
-* [makeBoxTxByCrypto]()
-* [makeSplitTxByCrypto]()
-* [issueTokenByCrypto]()
-* [makeTokenTxByCrypto]()
-* [makeContractTxByPrivKey]()
-* [makeContractTxByCrypto]()
-* [callContract]()
+* [signTxByPrivKey](https://github.com/BOXFoundation/box-js/wiki/API-:-Feature#signtxbyprivkey)
+* [signTxByCrypto](https://github.com/BOXFoundation/box-js/wiki/API-:-Feature#signtxbycrypto)
+* [makeBoxTxByCryptoUseBoxd](https://github.com/BOXFoundation/box-js/wiki/API-:-Feature#makeboxtxbycryptouseboxd)
+* [makeBoxTxByCrypto](https://github.com/BOXFoundation/box-js/wiki/API-:-Feature#makeboxtxbycrypto)
+* [makeSplitTxByCrypto](https://github.com/BOXFoundation/box-js/wiki/API-:-Feature#makesplittxbycrypto)
+* [issueTokenByCrypto](https://github.com/BOXFoundation/box-js/wiki/API-:-Feature#issuetokenbycrypto)
+* [makeTokenTxByCrypto](https://github.com/BOXFoundation/box-js/wiki/API-:-Feature#maketokentxbycrypto)
+* [makeContractTxByPrivKey](https://github.com/BOXFoundation/box-js/wiki/API-:-Feature#makecontracttxbyprivkey)
+* [makeContractTxByCrypto](https://github.com/BOXFoundation/box-js/wiki/API-:-Feature#makecontracttxbycrypto)
+* [callContract](https://github.com/BOXFoundation/box-js/wiki/API-:-Feature#callcontract)
 
 ## Premise
 ```js
