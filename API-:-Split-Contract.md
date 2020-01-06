@@ -1,7 +1,7 @@
 [<<< Return API Reference](https://github.com/BOXFoundation/box-js/wiki/API-Reference) 
 
 ## Navigation
-* [makeUnsignedSplitAddrTx](https://github.com/BOXFoundation/box-js/wiki/API-:-Contract#makeunsignedcontracttx)
+* [makeUnsignedSplitAddrTx](https://github.com/BOXFoundation/box-js/wiki/API-:-Split-Contract#makeunsignedsplitaddrtx)
 
 ## Methods
 
