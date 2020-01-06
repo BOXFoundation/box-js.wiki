@@ -5,6 +5,39 @@
 
 ## Interface
 
+### Crypto
+Key store: Crypto.
+
+    Crypto {
+      id: <string>;
+      address: <string>;
+      crypto: {
+        ciphertext: <string>;
+        cipher: <string>;
+        cipherparams: {
+          iv: <string>;
+        };
+        mac: <string>;
+        kdfparams: {
+          salt: <string>;
+          dklen: <number>;
+          n: <number>;
+          r: <number>;
+          p: <number>;
+        };
+      };
+    }
+---
+### Account
+Account && Wallet.
+
+    Account {
+      cryptoJSON: <Crypto>;
+      updateTime: <number>;
+      P2PKH: <string>;
+      name: <string>;
+    }
+---
 ### Vin
 Transaction detail: Vin.
 
@@ -37,37 +70,12 @@ Transaction detail.
         vout: <Vout[]>;
       }
 ---
-### Crypto
-Key store: Crypto.
+### UnsignedTx
+Unsigned Transaction.
 
-    Crypto {
-      id: <string>;
-      address: <string>;
-      crypto: {
-        ciphertext: <string>;
-        cipher: <string>;
-        cipherparams: {
-          iv: <string>;
-        };
-        mac: <string>;
-        kdfparams: {
-          salt: <string>;
-          dklen: <number>;
-          n: <number>;
-          r: <number>;
-          p: <number>;
-        };
-      };
-    }
----
-### Account
-Account && Wallet.
-
-    Account {
-      cryptoJSON: <Crypto>;
-      updateTime: <number>;
-      P2PKH: <string>;
-      name: <string>;
+    UnsignedTx {
+      tx: <TX>;
+      rawMsgs: <string[]>;
     }
 ---
 ### DetailVin
@@ -110,13 +118,5 @@ Transaction detail.
             vin: <DetailVin[]>;
             vout: <DetailVout[]>;
         };
-    }
----
-### UnsignedTx
-Unsigned Transaction.
-
-    UnsignedTx {
-      tx: <TX>;
-      rawMsgs: <string[]>;
     }
 ---
