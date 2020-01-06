@@ -1,7 +1,10 @@
 [<<< Return API Reference](https://github.com/BOXFoundation/box-js/wiki/API-Reference) 
 
 ## Navigation
-* [faucet](https://github.com/BOXFoundation/box-js/wiki/API-:-Transaction#faucet)
+* [getTokenbalance](https://github.com/BOXFoundation/box-js/wiki/API-:-Token#gettokenbalance)
+* [getTokenbalances]https://github.com/BOXFoundation/box-js/wiki/API-:-Token#gettokenbalances)
+* [makeUnsignedTokenIssueTx](https://github.com/BOXFoundation/box-js/wiki/API-:-Token#makeunsignedtokenissuetx)
+* [makeUnsignedTokenTx](https://github.com/BOXFoundation/box-js/wiki/API-:-Token#makeunsignedtokentx)
 
 ## Premise
 ```js
