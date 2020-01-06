@@ -1,12 +1,9 @@
 [<<< Return API Reference](https://github.com/BOXFoundation/box-js/wiki/API-Reference) 
 
 ## Navigation
-* [faucet](https://github.com/BOXFoundation/box-js/wiki/API-:-Transaction#faucet)
-* [getBalance](https://github.com/BOXFoundation/box-js/wiki/API-:-Transaction#getbalance)
-* [getBalances](https://github.com/BOXFoundation/box-js/wiki/API-:-Transaction#getbalances)
-* [makeUnsignedBOXTx](https://github.com/BOXFoundation/box-js/wiki/API-:-Transaction#makeunsignedboxtx)
-* [fetchUtxos](https://github.com/BOXFoundation/box-js/wiki/API-:-Transaction#fetchutxos)
-* [createRawTx](https://github.com/BOXFoundation/box-js/wiki/API-:-Transaction#createrawtx)
+* [makeUnsignedContractTx](https://github.com/BOXFoundation/box-js/wiki/API-:-Contract#makeunsignedcontracttx)
+* [callContract](https://github.com/BOXFoundation/box-js/wiki/API-:-Contract#callcontract)
+* [getLogs](https://github.com/BOXFoundation/box-js/wiki/API-:-Contract#getlogs)
 
 ## Premise
 ```js
