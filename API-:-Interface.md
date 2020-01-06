@@ -16,115 +16,141 @@
 ### Crypto
 Key store: Crypto.
 
-    Crypto {
-      id: <string>;
-      address: <string>;
-      crypto: {
-        ciphertext: <string>;
-        cipher: <string>;
-        cipherparams: {
-          iv: <string>;
-        };
-        mac: <string>;
-        kdfparams: {
-          salt: <string>;
-          dklen: <number>;
-          n: <number>;
-          r: <number>;
-          p: <number>;
-        };
-      };
-    }
+```ts
+Crypto {
+  id: <string>;
+  address: <string>;
+  crypto: {
+    ciphertext: <string>;
+    cipher: <string>;
+    cipherparams: {
+      iv: <string>;
+    };
+    mac: <string>;
+    kdfparams: {
+      salt: <string>;
+      dklen: <number>;
+      n: <number>;
+      r: <number>;
+      p: <number>;
+    };
+  };
+}
+```
 ---
+
 ### Account
 Account && Wallet.
 
-    Account {
-      cryptoJSON: <Crypto>;
-      updateTime: <number>;
-      P2PKH: <string>;
-      name: <string>;
-    }
+```ts
+Account {
+  cryptoJSON: <Crypto>;
+  updateTime: <number>;
+  P2PKH: <string>;
+  name: <string>;
+}
+```
 ---
+
 ### Vin
 Transaction detail: Vin.
 
-    Vin {
-      prev_out_point: {
-        hash: <string>;
-        index: <number>;
-      };
-      script_sig: <string>;
-      sequence?: <number>;
-    }
+```ts
+Vin {
+  prev_out_point: {
+    hash: <string>;
+    index: <number>;
+  };
+  script_sig: <string>;
+  sequence?: <number>;
+}
+```
 ---
+
 ### Vout
 Transaction detail: Vout.
 
-    Vout {
-      script_pub_key: <string>;
-      value: <string>;
-    }
+```ts
+Vout {
+  script_pub_key: <string>;
+  value: <string>;
+}
+```
 ---
+
 ### TX
 Transaction detail.
 
-    TX {
-        data?;
-        lock_time?: <string>;
-        magic?: <number>;
-        version?: <number>;
-        vin: <Vin[]>;
-        vout: <Vout[]>;
-      }
+```ts
+TX {
+  data?;
+  lock_time?: <string>;
+  magic?: <number>;
+  version?: <number>;
+  vin: <Vin[]>;
+  vout: <Vout[]>;
+}
+```
 ---
+
 ### UnsignedTx
 Unsigned Transaction.
 
-    UnsignedTx {
-      tx: <TX>;
-      rawMsgs: <string[]>;
-    }
+```ts
+UnsignedTx {
+  tx: <TX>;
+  rawMsgs: <string[]>;
+}
+```
 ---
+
 ### DetailVin
 Transaction detail: Vin.
 
-    DetailVin {
-      prev_out_detail: {
-        addr: <string>;
-        value: <string>;
-        script_pub_key: <string>;
-        script_disasm: <string>;
-        type: <string>;
-      };
-      script_sig: <string>;
-      sequence: <number>;
-      prev_out_point: <string>;
-    }
+```ts
+DetailVin {
+  prev_out_detail: {
+    addr: <string>;
+    value: <string>;
+    script_pub_key: <string>;
+    script_disasm: <string>;
+    type: <string>;
+  };
+  script_sig: <string>;
+  sequence: <number>;
+  prev_out_point: <string>;
+}
+```
 ---
+
 ### DetailVout
 Transaction detail: Vout.
 
-    DetailVout {
-      addr: <string>;
-      value: <string>;
-      script_pub_key: <string>;
-      script_disasm: <string>;
-      type: <string>;
-    }
+```ts
+DetailVout {
+  addr: <string>;
+  value: <string>;
+  script_pub_key: <string>;
+  script_disasm: <string>;
+  type: <string>;
+}
+```
 ---
+
 ### TxDetail
 Transaction detail.
 
-    TxDetail {
-        version: <number>;
-        block_time: <string>;
-        block_height: <number>;
-        status: <string>;
-        detail: {
-            hash: <string>;
-            vin: <DetailVin[]>;
-            vout: <DetailVout[]>;
-        };
-    }
+```ts
+TxDetail {
+    version: <number>;
+    block_time: <string>;
+    block_height: <number>;
+    status: <string>;
+    detail: {
+        hash: <string>;
+        vin: <DetailVin[]>;
+        vout: <DetailVout[]>;
+    };
+}
+```
 ---
