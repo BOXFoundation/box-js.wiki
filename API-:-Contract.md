@@ -7,7 +7,7 @@
 
 ## Premise
 ```js
-boxdjs.Contract.setProvider(url, src, Mock.privatekey_4)
+boxdjs.Contract.setProvider('http://xxx', from, privateKey)
 ```
 
 ## Methods
