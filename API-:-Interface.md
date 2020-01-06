@@ -1,7 +1,15 @@
 [<<< Return API Reference](https://github.com/BOXFoundation/box-js/wiki/API-Reference) 
 
 ## Navigation
-* [faucet](https://github.com/BOXFoundation/box-js/wiki/API-:-Transaction#faucet)
+* [Crypto](https://github.com/BOXFoundation/box-js/wiki/API-:-Interface#crypto)
+* [Account](https://github.com/BOXFoundation/box-js/wiki/API-:-Interface#account)
+* [Vin](https://github.com/BOXFoundation/box-js/wiki/API-:-Interface#vin)
+* [Vout](https://github.com/BOXFoundation/box-js/wiki/API-:-Interface#vout)
+* [TX](https://github.com/BOXFoundation/box-js/wiki/API-:-Interface#tx)
+* [UnsignedTx](https://github.com/BOXFoundation/box-js/wiki/API-:-Interface#unsignedtx)
+* [DetailVin](https://github.com/BOXFoundation/box-js/wiki/API-:-Interface#detailvin)
+* [DetailVout](https://github.com/BOXFoundation/box-js/wiki/API-:-Interface#detailvout)
+* [TxDetail](https://github.com/BOXFoundation/box-js/wiki/API-:-Interface#txdetail)
 
 ## Interface
 
